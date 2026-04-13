@@ -1,0 +1,14 @@
+{
+    "name": "Facebook Page Block",
+    "version": "1.0.0",
+    "description": "Provides Facebook Page integration block.",
+    "author": "Jankx",
+    "extension_id": "facebook-page",
+    "caller": {
+        "file": "FacebookPageExtension.php",
+        "class": "Jankx\\Extensions\\FacebookPage\\FacebookPageExtension",
+        "method": "init"
+    },
+    "auto_activate": true,
+    "enabled": true
+}
