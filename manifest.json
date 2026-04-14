@@ -1,6 +1,6 @@
 {
     "name": "Facebook Page Block",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Provides Facebook Page integration block.",
     "author": "Jankx",
     "extension_id": "facebook-page",
